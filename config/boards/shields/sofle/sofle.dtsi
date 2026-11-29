@@ -10,6 +10,11 @@
 #include "sofle-layouts.dtsi"
 #include <dt-bindings/led/led.h>
 
+// The E73 matrix uses P0.09/NFC1 and P0.10/NFC2 as row GPIOs.
+&uicr {
+    nfct-pins-as-gpios;
+};
+
 / {
     chosen {
         zephyr,display = &oled;

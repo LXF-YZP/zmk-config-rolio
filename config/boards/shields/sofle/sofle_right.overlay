@@ -31,6 +31,10 @@
         ;
 };
 
+&right_encoder {
+    status = "okay";
+};
+
 // Trackpad I2C pins: SCL=P0.20, SDA=P0.17.
 &i2c0_default {
     group1 {

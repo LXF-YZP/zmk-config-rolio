@@ -44,3 +44,7 @@
 &tps43_split {
     status = "okay";
 };
+
+&left_encoder {
+    status = "okay";
+};
